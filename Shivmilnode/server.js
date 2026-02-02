@@ -54,7 +54,7 @@ app.post('/api/mailsend', async (req, res) => {
 
     const mailOptions = {
       from: '"Shivshankar Patil" <shivshankar.video@gmail.com>',
-      to: "shivshankar.patil@gmail.com",
+      to: "shivushankarpatil1@gmail.com",
       subject: "New Video Editing Inquiry",
       html: htmlContentForAdmin,
     };
@@ -83,4 +83,5 @@ app.get('/', (req, res) => {
 });
 
 module.exports = app;
+
 
