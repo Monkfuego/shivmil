@@ -19,9 +19,9 @@ const transporter = nodemailer.createTransport({
 });
 
 // API route for sending email
-app.post('/api/mailsend', async (res) => {
+app.post('/api/mailsend', async (req, res) => {
   try {
-    const { fullName, phoneNumber, address, pinCode, email } = res.body;
+    const { fullName, phoneNumber, address, pinCode, email } = req.body;
 
     const htmlContentForAdmin = `
       <div style="font-family: Arial, sans-serif; padding: 20px; background-color: #1a1a2e;">
@@ -83,3 +83,4 @@ app.get('/', (req, res) => {
 });
 
 module.exports = app;
+
